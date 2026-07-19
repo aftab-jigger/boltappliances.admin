@@ -1,0 +1,40 @@
+export const mockProducts = [
+  {
+    id: "1",
+    name: "Hisense 10kg Washer Dryer",
+    brand: "Hisense",
+    category: "Laundry",
+    subCategory: "Washer Dryer",
+    price: 449,
+    currency: "GBP",
+    stockQty: 12,
+    inStock: true,
+    image: "https://placehold.co/80x80?text=Product",
+  },
+
+  {
+    id: "2",
+    name: "Samsung Fridge Freezer",
+    brand: "Samsung",
+    category: "Refrigeration",
+    subCategory: "Fridge Freezer",
+    price: 699,
+    currency: "GBP",
+    stockQty: 5,
+    inStock: true,
+    image: "https://placehold.co/80x80?text=Product",
+  },
+
+  {
+    id: "3",
+    name: "Bosch Dishwasher",
+    brand: "Bosch",
+    category: "Dishwasher",
+    subCategory: "Freestanding",
+    price: 379,
+    currency: "GBP",
+    stockQty: 0,
+    inStock: false,
+    image: "https://placehold.co/80x80?text=Product",
+  },
+];
